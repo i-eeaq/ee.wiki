@@ -1,6 +1,5 @@
 Welcome to the ee wiki!
 https://www.google.com/?safe=active&ssui=on
-https://quantum-mechanics.wiki/
 https://croxyproxy.com
 https://exponent-calculations.i-eeaq.repl.co/
 https://croxyproxy.rocks

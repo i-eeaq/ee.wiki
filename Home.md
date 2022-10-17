@@ -6,3 +6,4 @@ https://croxyproxy.rocks
 https://www.bing.com
 https://www.yahoo.com
 https://quantum-mechanics.wiki
+https://php-proxy.com

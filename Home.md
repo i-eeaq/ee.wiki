@@ -5,3 +5,4 @@ https://exponent-calculations.i-eeaq.repl.co/
 https://croxyproxy.rocks
 https://www.bing.com
 https://www.yahoo.com
+https://quantum-mechanics.wiki

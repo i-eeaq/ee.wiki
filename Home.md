@@ -8,4 +8,4 @@ https://www.yahoo.com
 https://quantum-mechanics.wiki
 https://discordapp.com
 https://discord.com
-https://mhub.myohthegod.net/
+http://myohtheweb.edjiang1234.repl.co/

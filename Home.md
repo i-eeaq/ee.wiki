@@ -9,3 +9,4 @@ https://quantum-mechanics.wiki
 https://discordapp.com
 https://discord.com
 http://myohtheweb.edjiang1234.repl.co/
+https://mathpath.xyz

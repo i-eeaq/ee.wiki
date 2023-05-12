@@ -10,3 +10,4 @@ https://discordapp.com
 https://discord.com
 http://myohtheweb.edjiang1234.repl.co/
 https://mathpath.xyz
+https://open.spotify.com
